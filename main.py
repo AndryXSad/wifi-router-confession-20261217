@@ -5,8 +5,8 @@ import os
 # - the smart-fridge / doorbell / 3 a.m. search-history confession
 # - the buffering-wheel-is-a-moon confession
 # The winner below names an exact nightly time, the worst possible
-# moment (the plot twist), and an absurd workload no router should
-# have to carry unpaid: a movie, a baby monitor, and a whole wedding.
+# moment (the plot twist), and an absurd unpaid workload: a movie,
+# a baby monitor, and the neighbour's whole wedding livestream.
 
 LINE = (
     "I die every night at 11:47, right at the plot twist, because "
